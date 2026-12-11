@@ -6,145 +6,9 @@
   <title>Abhishek Saji Kumar | Materials Science &amp; Engineering</title>
   <meta name="description" content="Abhishek Saji Kumar studies optical materials, nanophotonics and 3D printing at Arizona State University. Explore research and publications.">
   <meta name="theme-color" content="#f9fbfa">
-  <!-- All styles and illustrations live in this file. Search for EDIT BIO to change the introduction. -->
-  <style>
-    :root {
-      --paper: #f9fbfa;
-      --ink: #102923;
-      --green: #006958;
-      --sub: #405953;
-      --edge: #cbdad4;
-      --serif: "Times New Roman", Times, Georgia, serif;
-    }
-    * { box-sizing: border-box }
-    html { scroll-behavior: smooth; scroll-padding-top: 1rem }
-    body { margin: 0; font: 1rem/1.6 "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--paper) }
-    h1,h2,h3,p,figure,ul { margin: 0 }
-    h1,h2,h3 { font-family: var(--serif); font-weight: 400; line-height: 1.05; text-wrap: balance }
-    a { color: inherit; text-underline-offset: .24em; text-decoration-thickness: 1px }
-    a:hover, summary:hover { color: var(--green) }
-    :focus-visible { outline: 3px solid #a67800; outline-offset: 5px }
-    .skip { position: absolute; top: -10rem; left: 1rem; background: white; padding: .5rem 1rem; z-index: 3 }
-    .skip:focus { top: .5rem }
-    .wrap { width: min(1180px,88%); margin-inline: auto }
-    .mast,nav,.brand,.links,figcaption,.contact-links,.bottom { display: flex; align-items: center }
-    .mast { min-height: 5.5rem; justify-content: space-between; border-bottom: 1px solid var(--edge) }
-    .brand { gap: .65rem; font-size: 1.24rem; font-weight: 700; letter-spacing: .06em; text-decoration: none }
-    .brand svg { width: 2.2rem; height: 2.2rem }
-    nav { gap: clamp(1rem,3.7vw,3.2rem) }
-    nav a,.links a,.contact-links a,.bottom a { font-size: .97rem; font-weight: 500; text-decoration: none; padding-block: .7rem }
-    nav a:hover,.contact-links a:hover,.bottom a:hover { text-decoration: underline }
-    .hero { display: grid; grid-template-columns: 46% 54%; align-items: center; padding-block: clamp(3rem,5.5vw,5.4rem) clamp(4rem,6.8vw,6rem) }
-    .eyebrow { display: flex; align-items: center; gap: .8rem; font-size: .81rem; text-transform: uppercase; letter-spacing: .13em; font-weight: 600; line-height: 1.55; color: var(--green) }
-    .eyebrow::before { content: ""; display: inline-block; width: 1.9rem; height: 2px; background: currentColor; flex: none }
-    h1 { font-size: clamp(4.25rem,7.7vw,6.85rem); line-height: .94; letter-spacing: -.047em; margin: .24em 0 .31em }
-    h1 span { display: block }
-    .role { font-weight: 600; font-size: clamp(1rem,1.32vw,1.13rem); letter-spacing: -.015em; margin-bottom: .7rem }
-    .intro { color: var(--sub); font-size: clamp(1.05rem,1.48vw,1.21rem); max-width: 42ch; line-height: 1.63; text-wrap: pretty }
-    .links { gap: 1.8rem; margin-top: 1.9rem; flex-wrap: wrap }
-    .links .primary { background: var(--green); color: #fff; padding: .84rem 1.45rem; border-radius: 6px; font-weight: 600 }
-    .links .primary:hover { background: #064538 }
-    .links .secondary,.more { text-decoration: underline; text-decoration-color: #6b988a; text-underline-offset: .36em }
-    .illustration { margin-left: 3%; position: relative; min-width: 0 }
-    .illustration>svg { width: 100%; display: block; overflow: visible }
-    figcaption { justify-content: center; gap: .8rem 1.3rem; flex-wrap: wrap; padding-top: .4rem; text-align: center }
-    .figtext { font-size: .9rem; color: var(--sub) }
-    .choice { display: inline-flex; border-radius: 2rem; padding: 3px; border: 1px solid #b4ccc3; background: #fff; gap: 1px }
-    .choice button { cursor: pointer; appearance: none; font: 500 .89rem/1.2 Arial,sans-serif; color: var(--sub); padding: .62rem .95rem; border-radius: 2rem; border: 0; background: transparent; min-height: 2.45rem }
-    .choice button:hover { background: #e3f0ec }
-    .choice button[aria-pressed="true"] { color: #fff; background: var(--ink) }
-    .platelet { transition: transform .8s cubic-bezier(.21,.75,.27,1) }
-    .hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
-    .split { display: grid; grid-template-columns: 32% 1fr; gap: 5%; border-top: 1px solid var(--edge); padding-block: clamp(3rem,5vw,4.8rem) }
-    h2 { font-size: clamp(2.4rem,4vw,3.6rem); letter-spacing: -.043em }
-    .context { color: var(--sub); margin-top: 1.1rem; max-width: 31ch; line-height: 1.65 }
-    .topics { padding-top: .45rem }
-    details+details { border-top: 1px solid var(--edge) }
-    summary { display: flex; align-items: center; gap: 1rem; cursor: pointer; list-style: none; line-height: 1.3; font-size: clamp(1.2rem,1.8vw,1.52rem); letter-spacing: -.025em; padding-block: 1.5rem }
-    summary::-webkit-details-marker { display: none }
-    details:first-child summary { padding-top: 0 }
-    summary svg { width: 2.3rem; height: 2.3rem; color: var(--green); flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round }
-    summary::after { content: "+"; font-size: 1.5rem; font-weight: 400; margin-left: auto; color: var(--green); padding-left: .1rem }
-    details[open] summary::after { content: "−" }
-    .topic { padding: 0 2.35rem 1.6rem 3.3rem; margin-top: -.45rem; color: var(--sub); max-width: 68ch; font-size: 1.06rem }
-    .topic a { display: inline-block; color: var(--green); margin-top: .75rem; font-size: .95rem }
-    .papers { list-style: none; padding: 0; margin-top: .45rem }
-    .papers li+li { border-top: 1px solid var(--edge); padding-top: 1.65rem; margin-top: 1.65rem }
-    .citation { font-size: .9rem; letter-spacing: .015em; color: var(--green); font-weight: 600; margin-bottom: .6rem }
-    .papers h3 { font-size: clamp(1.48rem,2.1vw,1.89rem); line-height: 1.18; letter-spacing: -.018em; text-wrap: pretty }
-    .papers h3 a { text-decoration: none }
-    .papers h3 a:hover { text-decoration: underline; text-underline-offset: .15em }
-    .authors { font-size: .95rem; color: var(--sub); margin-top: .62rem }
-    .more { display: inline-block; margin-top: 1.2rem; color: var(--green) }
-    footer { background: #103d35; color: #fff; margin-top: 1.6rem; padding-block: 4rem 1.2rem }
-    footer .split { border: none; padding: 0 0 3.3rem; align-items: start }
-    footer p { font-size: 1.1rem; max-width: 48ch; color: #e3f3eb }
-    footer a:hover { color: #d8f4e8 }
-    .contact-links { gap: .4rem 1.6rem; flex-wrap: wrap; margin-top: 1rem }
-    .contact-links a { text-decoration: underline; text-underline-offset: .36em; text-decoration-color: #a1ccc1 }
-    .bottom { border-top: 1px solid #50766b; padding-top: 1rem; justify-content: space-between; gap: 1rem; font-size: .9rem; color: #ddede6 }
-    .bottom a { font-size: .9rem }
-    [hidden] { display: none !important }
-    @media (max-width: 980px) {
-      .wrap { width: 90% }
-      .hero { grid-template-columns: 47% 53% }
-      .eyebrow { font-size: .75rem; letter-spacing: .09em }
-      .links { gap: 1rem }
-      .links .primary { padding-inline: 1rem }
-      .illustration { margin-left: 1.5% }
-      figcaption { gap: .6rem }
-    }
-    @media (max-width: 780px) {
-      .wrap { width: min(89%,600px) }
-      .mast { min-height: 4.5rem }
-      .hero,.split { grid-template-columns: 1fr; gap: 2rem }
-      .hero { padding-block: 3.2rem; gap: 1.8rem }
-      h1 { font-size: clamp(3.65rem,13vw,5.8rem) }
-      .illustration { margin: 0 auto; width: min(100%,500px) }
-      .intro,.context { max-width: 50ch }
-      .split { padding-block: 2.7rem }
-      .links { gap: 1.5rem }
-      .links .primary { padding-inline: 1.2rem }
-      footer .split { padding: 0 0 2rem; gap: 1.3rem }
-      footer { padding-top: 2.6rem }
-      .topics,.papers { padding-top: 0; margin-top: 0 }
-      .topic { padding-left: 0; padding-right: 0 }
-      .choice button { min-height: 2.75rem }
-    }
-    @media (max-width: 480px) {
-      .brand { gap: .33rem; font-size: 1rem }
-      .brand svg { width: 1.67rem }
-      nav { gap: .82rem }
-      nav a { font-size: .88rem }
-      .eyebrow::before { width: 1.1rem }
-      .eyebrow { gap: .54rem; font-size: .75rem }
-      .links { gap: 1.2rem }
-      .links a { font-size: .91rem }
-      .links .primary { padding-inline: .9rem }
-      .hero { padding-block: 2.9rem }
-      .topic { font-size: 1rem }
-      .contact-links { gap: .35rem 1.15rem }
-    }
-    @media (max-width: 370px) {
-      .brand span { display: none }
-      .links { gap: .3rem 1rem }
-      .eyebrow::before { display: none }
-      .bottom { flex-wrap: wrap }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto }
-      .platelet { transition: none }
-    }
-    @media print {
-      .mast,.choice,.links,.bottom,.skip,summary::after { display: none }
-      body,footer { background: white; color: black }
-      .wrap { width: 100% }
-      .hero,.split { padding-block: 1.75rem }
-      .papers li, details, figure { break-inside: avoid }
-      footer p,.contact-links a { color: black }
-      .topic { display: block }
-    }
-  </style>
+  <!-- Design lives in style.css. Search for EDIT BIO to change the introduction. -->
+  <link rel="stylesheet" href="style.css">
+
 </head>
 <body id="top">
   <a href="#main" class="skip">Skip to content</a>
@@ -158,8 +22,11 @@
       <span>ASK</span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
+      <a href="index.html#research">Research</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="simulations.html">Simulations</a>
+      <a href="design.html">Design</a>
+      <a href="off-the-clock.html">Off the Clock</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -275,10 +142,11 @@
           </g>
         </svg>
         <figcaption>
-          <span class="figtext">Gold nanoplatelets · schematic</span>
+          <span class="figtext">Gold nanoplatelets · schematic · move your cursor over it</span>
           <div class="choice" role="group" aria-label="Nanoplatelet arrangement" hidden>
             <button type="button" data-pattern="chains" aria-pressed="true">In chains</button>
             <button type="button" data-pattern="random" aria-pressed="false">Dispersed</button>
+            <button type="button" data-pattern="chiral" aria-pressed="false">Chiral</button>
           </div>
           <span class="hidden" id="arrangement" aria-live="polite"></span>
         </figcaption>
@@ -307,21 +175,6 @@
         <details>
           <summary>
             <svg viewBox="0 0 40 40" aria-hidden="true">
-              <g transform="rotate(-20 20 20)">
-                <rect x="7" y="7" width="9" height="9" rx="2"/><rect x="23" y="7" width="9" height="9" rx="2"/>
-                <rect x="7" y="23" width="9" height="9" rx="2"/><rect x="23" y="23" width="9" height="9" rx="2"/>
-              </g>
-              <circle cx="20" cy="20" r="2.4" fill="#d49c32" stroke="none"/>
-            </svg>
-            Metasurfaces for optical sensing
-          </summary>
-          <p class="topic">Tiny changes in the spacing of a repeating structure can sharpen its optical resonance. We studied how lattice spacing and light polarization affect a near-infrared sensor designed to detect changes in refractive index.<br>
-            <a href="https://doi.org/10.1364/OL.596131">Read the metasurface study</a>
-          </p>
-        </details>
-        <details>
-          <summary>
-            <svg viewBox="0 0 40 40" aria-hidden="true">
               <path d="m2 13 18-9 18 9-18 9zM2 20l18 9 18-9M2 27l18 9 18-9"/>
               <circle cx="20" cy="13" r="3" fill="#d49c32" stroke="none"/>
             </svg>
@@ -332,6 +185,33 @@
           </p>
         </details>
       </div>
+    </section>
+
+    <section class="block" id="mdiw" aria-labelledby="mdiw-h">
+      <div><h2 id="mdiw-h">Two inks, many layers</h2>
+        <p class="context">Multiphase direct ink writing (MDIW) feeds two inks into one nozzle and multiplies the layers inside a single printed line.</p>
+        <a class="more" href="https://doi.org/10.1016/j.addma.2021.102322">MDIW paper (Ravichandran et al., 2021)</a></div>
+      <div><canvas id="mdiw-c" width="760" height="360" role="img" aria-label="Two coloured inks flowing through a nozzle and splitting into thin layers"></canvas>
+        <div class="control"><label for="mdiw-n">Layer multipliers</label><input id="mdiw-n" type="range" min="0" max="5" value="2"><strong id="mdiw-out" aria-live="polite"></strong></div>
+        <p class="note">Schematic, not a flow simulation.</p></div>
+    </section>
+
+    <section class="block" id="membrane" aria-labelledby="mem-h">
+      <div><h2 id="mem-h">Soil-inspired membranes</h2>
+        <p class="context">3D-printed PVDF membranes with layered, hierarchical pores for separating oil from water.</p>
+        <a class="more" href="https://doi.org/10.1021/acsami.4c18528">Read the paper</a></div>
+      <div><canvas id="mem-c" width="760" height="360" role="img" aria-label="Water passing through a layered porous membrane while oil droplets stay above it"></canvas>
+        <div class="control"><span><strong>99.02%</strong> oil rejection</span><span><strong>99.48%</strong> flux recovery</span></div>
+        <p class="note">Blue: water. Amber: oil. Pore sizes and droplets are illustrative; the numbers are from the paper.</p></div>
+    </section>
+
+    <section class="block" id="metacomposite" aria-labelledby="meta-h">
+      <div><h2 id="meta-h">Meta-composite absorber</h2>
+        <p class="context">A 3D-printed composite that absorbs sunlight and turns it into heat.</p>
+        <p class="note">Work in progress.</p></div>
+      <div><canvas id="meta-c" width="760" height="360" role="img" aria-label="Light striking a printed layered composite, which warms up"></canvas>
+        <div class="control"><button type="button" id="sun" aria-pressed="true">Light on</button></div>
+        <p class="note">Concept sketch, not measured data.</p></div>
     </section>
 
     <!-- EDIT PUBLICATIONS: Copy a complete list item to add a paper. -->
@@ -383,20 +263,25 @@
     </div>
   </footer>
 
-  <script>
-    // On a personal GitHub Pages address, the subdomain is the GitHub username.
-    const owner = location.hostname.match(/^([a-z0-9-]+)[.]github[.]io$/i);
-    if (owner) {
-      const github = document.getElementById('github');
-      github.href = 'https://github.com/' + owner[1];
-      github.hidden = false;
-    }
-
-    // Project a square into the top plane of the resin illustration.
+  <script src="site.js"></script>
+  <script>    // Project a square into the top plane of the resin illustration.
     function project(u, v) {
       const x = 286 + 267 * u - 232 * v;
       const y = 30 + 123 * u + 130 * v;
       return 'translate(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px)';
+    }
+    // Two-arm spiral. hand = +1 or -1 sets the handedness; turn rotates the whole pattern.
+    function spiral(i, hand, turn) {
+      const arm = i % 2, t = Math.floor(i / 2) / 22;
+      const r = .06 + .39 * t, a = arm * Math.PI + hand * t * 4.2 + turn;
+      // tilt each platelet along its arm, inside the plane of the resin
+      const d = a + hand * Math.PI / 2, c = Math.cos(d), s = Math.sin(d);
+      const p = .908, q = .419, m = -.872, n = .489, det = p * n - m * q;
+      const col = (x, y) => { const u = (n * x - m * y) / det, v = (-q * x + p * y) / det;
+        const u2 = c * u - s * v, v2 = s * u + c * v; return [p * u2 + m * v2, q * u2 + n * v2]; };
+      const e = col(1, 0), f = col(0, 1);
+      return project(.5 + r * Math.cos(a), .5 + r * Math.sin(a)) +
+        ' matrix(' + [e[0], e[1], f[0], f[1], 0, 0].map(x => x.toFixed(3)).join(',') + ')';
     }
     const particles = document.getElementById('particles');
     const patternButtons = document.querySelectorAll('[data-pattern]');
@@ -418,7 +303,7 @@
         const random = project(u + (randomNumber() - .5) * .07, v + (randomNumber() - .5) * .15);
         particle.style.transform = chains;
         particles.appendChild(particle);
-        flakes.push({particle,chains,random});
+        flakes.push({particle,chains,random,chiral:spiral(flakes.length,1,0)});
       }
     }
     patternButtons.forEach(button => {
@@ -430,6 +315,26 @@
       });
     });
     document.querySelector('.choice').hidden = false;
+
+    // Cursor over the figure: platelets twist into a spiral. Left half and right half are mirror images.
+    const figure = document.querySelector('.illustration');
+    const art = figure.querySelector('svg');
+    const label = figure.querySelector('.figtext');
+    const restText = label.textContent;
+    art.addEventListener('pointermove', e => {
+      const box = art.getBoundingClientRect();
+      const x = (e.clientX - box.left) / box.width - .5, y = (e.clientY - box.top) / box.height - .5;
+      const hand = x < 0 ? -1 : 1;
+      flakes.forEach((f, i) => { f.particle.style.transform = spiral(i, hand, (x + y) * 2.5); });
+      label.textContent = (hand < 0 ? 'Left' : 'Right') + '-handed spiral · schematic';
+    });
+    art.addEventListener('pointerleave', e => {
+      if (e.pointerType === 'touch') return;
+      const pattern = document.querySelector('[data-pattern][aria-pressed="true"]').dataset.pattern;
+      flakes.forEach(f => { f.particle.style.transform = f[pattern]; });
+      label.textContent = restText;
+    });
   </script>
+  <script src="home.js"></script>
 </body>
 </html>
