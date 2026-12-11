@@ -176,3 +176,18 @@
     .pair p { margin-top: .6rem; color: var(--sub) }
     #curve-c { background: #fff; border: 1px solid var(--edge) }
     @media (max-width: 700px) { .pair { grid-template-columns: 1fr } }
+
+    .topic a { margin-top: .5rem }
+    .meta-stage { position: relative; margin-top: 1.4rem; border-radius: 14px; overflow: hidden; background: #05070d }
+    .meta .meta-stage canvas { height: 620px; border-radius: 0; cursor: none; touch-action: pan-y }
+    .meta-hint { position: absolute; top: .8rem; left: 0; right: 0; text-align: center; color: #fff3cf; font-size: .95rem; pointer-events: none }
+    .gauge { position: absolute; bottom: 1rem; width: 44%; color: #fff; pointer-events: none; line-height: 1.4 }
+    .gauge.left { left: 3% } .gauge.right { right: 3% }
+    .gauge span { display: block; font-weight: 600 } .gauge small { color: #b9c8d8 }
+    .gauge i { display: block; height: 9px; margin-top: .4rem; border-radius: 9px; background: #ffffff26; overflow: hidden }
+    .gauge b { display: block; height: 100%; width: 0; background: linear-gradient(90deg,#7a2cff,#ff5a2a,#ffd25a) }
+    @media (max-width: 700px) {
+      .meta .meta-stage canvas { height: 760px }
+      .gauge,.gauge.left,.gauge.right { left: 4%; right: auto; width: 92% }
+      .gauge.left { bottom: auto; top: 46% } .meta-hint { padding-inline: 1rem }
+    }
