@@ -158,3 +158,21 @@
     .card h3 { font-size: 1.35rem; margin: .8rem 0 .3rem }
     .card p { color: var(--sub); font-size: .95rem }
     @media (max-width: 780px) { .block { grid-template-columns: 1fr; gap: 1.4rem } nav { width: 100% } .mast { padding-block: .6rem } }
+
+    .mdiw-stage { position: relative; overflow: hidden; background: radial-gradient(circle at 50% 30%,#fff,#dcebe6) !important }
+    .block .mdiw-stage canvas { height: clamp(430px,52vw,640px); border: 0; background: transparent; cursor: grab; touch-action: pan-y }
+    .legend { position: absolute; left: 1rem; top: .8rem; display: grid; gap: .2rem; font-size: .9rem }
+    .legend i { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; margin-right: .45rem }
+    .section-bar { height: 2.4rem; margin-top: .9rem; border: 1px solid var(--ink); border-radius: 4px }
+
+    .hero-stage { position: relative; border-radius: 14px; overflow: hidden; background: radial-gradient(circle at 50% 40%,#1d5348,#07201b) }
+    .hero-stage canvas { display: block; width: 100%; aspect-ratio: 6/5; touch-action: pan-y }
+    .stage-text { position: absolute; left: 1rem; bottom: .7rem; color: #e3fff5; font-size: .92rem; background: rgba(4,24,19,.75); border-radius: 4px; padding: .15rem .6rem; margin-right: 1rem }
+    .meta { border-top: 1px solid var(--edge); padding-block: clamp(2.6rem,4.5vw,4rem) }
+    .meta .intro { max-width: 68ch; margin-top: .8rem }
+    .meta canvas { display: block; width: 100%; height: auto; border-radius: 10px }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin-block: 1.2rem }
+    .pair h3 { font-size: 1.5rem; margin-bottom: .6rem }
+    .pair p { margin-top: .6rem; color: var(--sub) }
+    #curve-c { background: #fff; border: 1px solid var(--edge) }
+    @media (max-width: 700px) { .pair { grid-template-columns: 1fr } }

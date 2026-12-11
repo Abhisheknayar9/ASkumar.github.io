@@ -44,111 +44,18 @@
           <a class="secondary" href="https://scholar.google.com/citations?user=Qb6TmysAAAAJ&amp;hl=en">Google Scholar</a>
         </div>
       </div>
-      <!-- A conceptual illustration of particle ordering, not microscopy or measured data. -->
+      <!-- A conceptual 3D illustration, not microscopy or measured data. -->
       <figure class="illustration">
-        <svg viewBox="0 0 610 468" role="img" aria-labelledby="fig-title fig-desc">
-          <title id="fig-title">Gold nanoplatelets in printed resin</title>
-          <desc id="fig-desc">Schematic of three transparent layers. The gold platelets on the upper layer can be shown in chains or dispersed.</desc>
-          <defs>
-            <linearGradient id="face" x1="0" y1=".25" x2=".94" y2=".64">
-              <stop stop-color="#e3fffa" stop-opacity=".8"/>
-              <stop offset=".36" stop-color="#9bd4c9" stop-opacity=".48"/>
-              <stop offset=".68" stop-color="#ecfffb" stop-opacity=".79"/>
-              <stop offset="1" stop-color="#66b4a7" stop-opacity=".65"/>
-            </linearGradient>
-            <linearGradient id="edge-l">
-              <stop stop-color="#53aa9b"/><stop offset=".05" stop-color="#a5ebdc"/>
-              <stop offset=".27" stop-color="#6db9ae"/><stop offset=".7" stop-color="#c1f4e8"/>
-              <stop offset=".99" stop-color="#46a698"/><stop offset="1" stop-color="#208572"/>
-            </linearGradient>
-            <linearGradient id="edge-r">
-              <stop stop-color="#166b60"/><stop offset=".04" stop-color="#62b8aa"/>
-              <stop offset=".5" stop-color="#298c7d"/><stop offset=".78" stop-color="#87dace"/>
-              <stop offset="1" stop-color="#22796e"/>
-            </linearGradient>
-            <linearGradient id="foil" x1="0" y1="0" x2=".85" y2="1">
-              <stop stop-color="#ffe7a0"/><stop offset=".34" stop-color="#d09329"/>
-              <stop offset=".57" stop-color="#ffdc78"/><stop offset="1" stop-color="#ca7912"/>
-            </linearGradient>
-            <linearGradient id="metal">
-              <stop stop-color="#c48a27"/><stop offset=".23" stop-color="#ffda70"/>
-              <stop offset=".66" stop-color="#9b5812"/><stop offset=".88" stop-color="#663c11"/>
-              <stop offset="1" stop-color="#b77c22"/>
-            </linearGradient>
-            <linearGradient id="ray">
-              <stop stop-color="#00be78" stop-opacity="0"/><stop offset=".22" stop-color="#00cd7c"/>
-              <stop offset=".5" stop-color="#14e995"/><stop offset=".77" stop-color="#00bc7e"/>
-              <stop offset="1" stop-color="#00be78" stop-opacity="0"/>
-            </linearGradient>
-            <radialGradient id="spot">
-              <stop stop-color="#fff"/><stop offset=".18" stop-color="#fffcd1" stop-opacity=".96"/>
-              <stop offset=".49" stop-color="#72ffd0" stop-opacity=".68"/><stop offset="1" stop-color="#33ffb5" stop-opacity="0"/>
-            </radialGradient>
-            <radialGradient id="wash">
-              <stop stop-color="#76d0bc" stop-opacity=".18"/><stop offset="1" stop-color="#77d6ba" stop-opacity="0"/>
-            </radialGradient>
-            <filter id="soft" x="-50%" y="-50%" width="200%" height="240%">
-              <feGaussianBlur stdDeviation="17"/>
-            </filter>
-            <filter id="glow" x="-20%" y="-1000%" width="140%" height="2200%">
-              <feGaussianBlur stdDeviation="5"/>
-            </filter>
-            <pattern id="weave" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(24.74)">
-              <path d="M0 0H12" stroke="#fff" stroke-width="3"/>
-              <path d="M0 4H12" stroke="#216f62" stroke-width="1"/>
-            </pattern>
-            <pattern id="mesh" width="72" height="36" patternUnits="userSpaceOnUse">
-              <path d="M0 0 72 36 M72 0 0 36" stroke="#258879" stroke-width=".65" fill="none"/>
-            </pattern>
-            <path id="diamond" d="M54 163 286 33 553 156 321 286Z"/>
-            <g id="sheet" stroke-linejoin="round">
-              <path d="M54 181 286 51 553 174 321 304Z" fill="#75c6b6" opacity=".24" stroke="#2a7d6c"/>
-              <path d="M54 163v18l267 123v-18Z" fill="url(#edge-l)" stroke="#489990"/>
-              <path d="M321 286v18l232-130v-18Z" fill="url(#edge-r)" stroke="#328577"/>
-              <path d="m54 176 267 123 232-130M54 166l267 123 232-130" stroke="#fff" stroke-opacity=".62" fill="none"/>
-              <use href="#diamond" fill="url(#face)" stroke="#559e91" stroke-width="1.3"/>
-              <use href="#diamond" fill="none" stroke="#f1fffa" stroke-width="1.7" transform="translate(4.5 2.4) scale(.985)"/>
-            </g>
-            <g id="flake">
-              <ellipse cx="1" cy="4.6" rx="13.5" ry="6.3" fill="#144736" opacity=".18"/>
-              <path d="M-13 0v3l6 6h13l7-6V0L6-6H-7Z" fill="url(#metal)" stroke="#8c5c14" stroke-width=".65"/>
-              <path d="M-13 0-7-6H6L13 0 6 6H-7Z" fill="url(#foil)" stroke="#bb8627" stroke-width=".8"/>
-              <path d="M-12 0-6.5-5.5H6" fill="none" stroke="#fff5c3"/>
-            </g>
-          </defs>
-          <ellipse cx="312" cy="236" rx="310" ry="228" fill="url(#wash)"/>
-          <use href="#diamond" transform="translate(6 167)" fill="#145746" opacity=".21" filter="url(#soft)"/>
-          <g fill="none" stroke="#2d8d7f" stroke-opacity=".38" stroke-dasharray="3 5">
-            <path d="M54 113V333M553 108V328M286 5V182M321 277V456"/>
-          </g>
-          <g transform="translate(0 130)">
-            <use href="#sheet"/>
-            <use href="#diamond" fill="url(#mesh)" opacity=".63"/>
-          </g>
-          <g transform="translate(0 65)">
-            <use href="#sheet"/>
-            <use href="#diamond" fill="url(#weave)" opacity=".52"/>
-          </g>
-          <use href="#sheet"/>
-          <g id="particles"></g>
-          <rect x="1" y="153" width="606" height="9" fill="url(#ray)" opacity=".73" filter="url(#glow)"/>
-          <rect x="1" y="156" width="606" height="2.5" fill="url(#ray)"/>
-          <path d="M93 157.3H514" stroke="#dcfff3" stroke-width="1.1"/>
-          <circle cx="303.5" cy="157" r="30" fill="url(#spot)"/>
-          <path d="M303.5 128v58M271 157h63" stroke="white" opacity=".83"/>
-          <g fill="#107565">
-            <circle cx="54" cy="163" r="2.7"/><circle cx="553" cy="156" r="2.7"/>
-            <circle cx="321" cy="416" r="2.7"/><circle cx="286" cy="33" r="2.7"/>
-          </g>
-        </svg>
+        <div class="hero-stage"><canvas id="gold-c" role="img" aria-label="A green laser aligns gold nanocubes in resin, then each cube twists into a chiral nanoparticle"></canvas>
+          <p class="stage-text" id="gold-text" aria-live="off"></p></div>
         <figcaption>
-          <span class="figtext">Gold nanoplatelets · schematic · move your cursor over it</span>
-          <div class="choice" role="group" aria-label="Nanoplatelet arrangement" hidden>
-            <button type="button" data-pattern="chains" aria-pressed="true">In chains</button>
-            <button type="button" data-pattern="random" aria-pressed="false">Dispersed</button>
-            <button type="button" data-pattern="chiral" aria-pressed="false">Chiral</button>
+          <div class="choice" role="group" aria-label="Animation step">
+            <button type="button" data-step="0" aria-pressed="false">Scattered</button>
+            <button type="button" data-step="1" aria-pressed="false">Aligned</button>
+            <button type="button" data-step="2" aria-pressed="false">Chiral</button>
+            <button type="button" data-step="play" aria-pressed="true">Play</button>
           </div>
-          <span class="hidden" id="arrangement" aria-live="polite"></span>
+          <span class="figtext">Schematic · cursor left or right changes the twist direction</span>
         </figcaption>
       </figure>
     </section>
@@ -189,11 +96,18 @@
 
     <section class="block" id="mdiw" aria-labelledby="mdiw-h">
       <div><h2 id="mdiw-h">Two inks, many layers</h2>
-        <p class="context">Multiphase direct ink writing (MDIW) feeds two inks into one nozzle and multiplies the layers inside a single printed line.</p>
-        <a class="more" href="https://doi.org/10.1016/j.addma.2021.102322">MDIW paper (Ravichandran et al., 2021)</a></div>
-      <div><canvas id="mdiw-c" width="760" height="360" role="img" aria-label="Two coloured inks flowing through a nozzle and splitting into thin layers"></canvas>
-        <div class="control"><label for="mdiw-n">Layer multipliers</label><input id="mdiw-n" type="range" min="0" max="5" value="2"><strong id="mdiw-out" aria-live="polite"></strong></div>
-        <p class="note">Schematic, not a flow simulation.</p></div>
+        <p class="context">Multiphase direct ink writing (MDIW) feeds two inks into one printhead and multiplies the layers inside a single printed line.</p>
+        <p class="context">We used it to print PVDF / PVDF-ZnO membranes for filtering treated sewage effluent, with UV-assisted flux recovery.</p>
+        <a class="more" href="https://www.sciencedirect.com/science/article/pii/S1385894726124139">Read our membrane paper</a><br>
+        <a class="more" href="https://doi.org/10.1016/j.addma.2021.102322">The MDIW method (Ravichandran et al., 2021)</a></div>
+      <div>
+        <div class="stage mdiw-stage"><canvas id="mdiw-c" role="img" aria-label="3D model of a two-ink printhead with stacked layer multipliers printing a striped line"></canvas>
+          <p class="legend"><span><i style="background:#0b8a74"></i>PVDF</span><span><i style="background:#e0a43a"></i>PVDF-ZnO</span></p></div>
+        <div class="control"><label for="mdiw-n">Layer multipliers</label><input id="mdiw-n" type="range" min="0" max="5" value="3"><strong id="mdiw-out" aria-live="polite"></strong>
+          <button type="button" id="mdiw-cut" aria-pressed="true">Cutaway</button></div>
+        <div class="section-bar" id="mdiw-bar" aria-hidden="true"></div>
+        <p class="note">Above: cross-section of the printed line. Drag the model to rotate it. Schematic, not to scale.</p>
+      </div>
     </section>
 
     <section class="block" id="membrane" aria-labelledby="mem-h">
@@ -205,13 +119,20 @@
         <p class="note">Blue: water. Amber: oil. Pore sizes and droplets are illustrative; the numbers are from the paper.</p></div>
     </section>
 
-    <section class="block" id="metacomposite" aria-labelledby="meta-h">
-      <div><h2 id="meta-h">Meta-composite absorber</h2>
-        <p class="context">A 3D-printed composite that absorbs sunlight and turns it into heat.</p>
-        <p class="note">Work in progress.</p></div>
-      <div><canvas id="meta-c" width="760" height="360" role="img" aria-label="Light striking a printed layered composite, which warms up"></canvas>
-        <div class="control"><button type="button" id="sun" aria-pressed="true">Light on</button></div>
-        <p class="note">Concept sketch, not measured data.</p></div>
+    <section class="meta" id="metacomposite" aria-labelledby="meta-h">
+      <h2 id="meta-h">Meta-composite absorber</h2>
+      <p class="intro">Copper nanoparticles with a copper oxide layer complexed with a ligand. The aim of this molecular engineering is to turn light into heat through two pathways instead of one.</p>
+      <div class="control"><button type="button" id="sun" aria-pressed="true">Light on</button><span>Same light on both sides</span></div>
+      <div class="pair">
+        <div><h3>Without molecular engineering</h3>
+          <canvas id="bare-c" width="560" height="520" role="img" aria-label="Bare copper nanoparticle heating weakly through one pathway"></canvas>
+          <p><strong>One pathway.</strong> Plasmonic absorption in the metallic copper.</p></div>
+        <div><h3>With molecular engineering</h3>
+          <canvas id="eng-c" width="560" height="520" role="img" aria-label="Copper nanoparticle with oxide layer and ligands heating more strongly through two pathways"></canvas>
+          <p><strong>Two pathways.</strong> Plasmonic absorption in the copper core, plus ligand-to-metal charge transfer (LMCT) at the oxide layer.</p></div>
+      </div>
+      <canvas id="curve-c" width="1140" height="300" role="img" aria-label="Illustrative temperature against time: the engineered particle heats more than the bare one"></canvas>
+      <p class="note">Illustration only. The heat spread is a simple diffusion model and the difference in strength is chosen for display, not measured. Work in progress.</p>
     </section>
 
     <!-- EDIT PUBLICATIONS: Copy a complete list item to add a paper. -->
@@ -221,6 +142,10 @@
         <a class="more" href="https://scholar.google.com/citations?user=Qb6TmysAAAAJ&amp;hl=en">All papers on Google Scholar</a>
       </div>
       <ul class="papers">
+        <li>
+          <p class="citation">Chemical Engineering Journal &nbsp;·&nbsp; 2026</p>
+          <h3><a href="https://www.sciencedirect.com/science/article/pii/S1385894726124139">Multiphase direct ink writing of PVDF/PVDF-ZnO membranes for treated sewage effluent filtration and UV-assisted flux recovery</a></h3>
+        </li>
         <li>
           <p class="citation">Nano Letters &nbsp;·&nbsp; 2026</p>
           <h3><a href="https://doi.org/10.1021/acs.nanolett.6c05145">Internal Symmetry-Driven Modal Convergence Enhances Chiral Scattering</a></h3>
@@ -263,78 +188,12 @@
     </div>
   </footer>
 
-  <script src="site.js"></script>
-  <script>    // Project a square into the top plane of the resin illustration.
-    function project(u, v) {
-      const x = 286 + 267 * u - 232 * v;
-      const y = 30 + 123 * u + 130 * v;
-      return 'translate(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px)';
-    }
-    // Two-arm spiral. hand = +1 or -1 sets the handedness; turn rotates the whole pattern.
-    function spiral(i, hand, turn) {
-      const arm = i % 2, t = Math.floor(i / 2) / 22;
-      const r = .06 + .39 * t, a = arm * Math.PI + hand * t * 4.2 + turn;
-      // tilt each platelet along its arm, inside the plane of the resin
-      const d = a + hand * Math.PI / 2, c = Math.cos(d), s = Math.sin(d);
-      const p = .908, q = .419, m = -.872, n = .489, det = p * n - m * q;
-      const col = (x, y) => { const u = (n * x - m * y) / det, v = (-q * x + p * y) / det;
-        const u2 = c * u - s * v, v2 = s * u + c * v; return [p * u2 + m * v2, q * u2 + n * v2]; };
-      const e = col(1, 0), f = col(0, 1);
-      return project(.5 + r * Math.cos(a), .5 + r * Math.sin(a)) +
-        ' matrix(' + [e[0], e[1], f[0], f[1], 0, 0].map(x => x.toFixed(3)).join(',') + ')';
-    }
-    const particles = document.getElementById('particles');
-    const patternButtons = document.querySelectorAll('[data-pattern]');
-    const flakes = [];
-    // Seeded positions keep the illustration consistent from visit to visit.
-    let seed = 37;
-    function randomNumber() {
-      seed = (seed * 16807) % 2147483647;
-      return seed / 2147483647;
-    }
-    for (let row = 0; row < 5; row++) {
-      for (let col = 0; col < 9; col++) {
-        const particle = document.createElementNS('http://www.w3.org/2000/svg','use');
-        particle.setAttribute('href','#flake');
-        particle.setAttribute('class','platelet');
-        const u = .08 + col * .105;
-        const v = .08 + row * .21;
-        const chains = project(u,v);
-        const random = project(u + (randomNumber() - .5) * .07, v + (randomNumber() - .5) * .15);
-        particle.style.transform = chains;
-        particles.appendChild(particle);
-        flakes.push({particle,chains,random,chiral:spiral(flakes.length,1,0)});
-      }
-    }
-    patternButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        const pattern = button.dataset.pattern;
-        flakes.forEach(flake => { flake.particle.style.transform = flake[pattern]; });
-        patternButtons.forEach(b => b.setAttribute('aria-pressed',String(b === button)));
-        document.getElementById('arrangement').textContent = 'Showing gold nanoplatelets ' + button.textContent.toLowerCase() + '.';
-      });
-    });
-    document.querySelector('.choice').hidden = false;
-
-    // Cursor over the figure: platelets twist into a spiral. Left half and right half are mirror images.
-    const figure = document.querySelector('.illustration');
-    const art = figure.querySelector('svg');
-    const label = figure.querySelector('.figtext');
-    const restText = label.textContent;
-    art.addEventListener('pointermove', e => {
-      const box = art.getBoundingClientRect();
-      const x = (e.clientX - box.left) / box.width - .5, y = (e.clientY - box.top) / box.height - .5;
-      const hand = x < 0 ? -1 : 1;
-      flakes.forEach((f, i) => { f.particle.style.transform = spiral(i, hand, (x + y) * 2.5); });
-      label.textContent = (hand < 0 ? 'Left' : 'Right') + '-handed spiral · schematic';
-    });
-    art.addEventListener('pointerleave', e => {
-      if (e.pointerType === 'touch') return;
-      const pattern = document.querySelector('[data-pattern][aria-pressed="true"]').dataset.pattern;
-      flakes.forEach(f => { f.particle.style.transform = f[pattern]; });
-      label.textContent = restText;
-    });
-  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="site.js"></script>
+  <script src="gold3d.js"></script>
+  <script src="heat.js"></script>
+  
   <script src="home.js"></script>
+  <script src="mdiw3d.js"></script>
 </body>
 </html>
