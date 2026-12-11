@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Design | Abhishek Saji Kumar</title>
   <meta name="description" content="Mechanical and interface design by Abhishek Saji Kumar.">
-  <meta name="theme-color" content="#f9fbfa">
+  <meta name="theme-color" content="#ffffff">
   <!-- Design lives in style.css. Search for EDIT BIO to change the introduction. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
 </head>
@@ -15,8 +17,8 @@
   <header class="wrap mast">
     <a href="index.html" class="brand" aria-label="Abhishek Saji Kumar, home">
       <svg viewBox="0 0 38 38" aria-hidden="true">
-        <path fill="#006958" d="M1 13 19 3 37 13 19 23Z"/>
-        <path d="m3 19 16 9 16-9M3 25l16 9 16-9" stroke="#006958" stroke-width="2.7" fill="none"/>
+        <path fill="#0b6e5f" d="M1 13 19 3 37 13 19 23Z"/>
+        <path d="m3 19 16 9 16-9M3 25l16 9 16-9" stroke="#0b6e5f" stroke-width="2.7" fill="none"/>
         <circle cx="19" cy="13" r="3.3" fill="#ffce70"/>
       </svg>
       <span>ASK</span>
@@ -32,26 +34,43 @@
   </header>
 
   <main id="main" class="wrap">
-    <div class="page-head"><p class="eyebrow">Mechanical &amp; interface design</p><h1>Design</h1><p class="intro">Parts, structures and interfaces I have designed.</p></div>
-    <section class="block" aria-labelledby="aux-h">
-      <div><h2 id="aux-h">Live: auxetic lattice</h2>
-        <p class="context">A re-entrant honeycomb gets wider when you stretch it, unlike most materials.</p></div>
-      <div><canvas id="aux-c" width="760" height="420" role="img" aria-label="Re-entrant honeycomb lattice expanding sideways as it is stretched"></canvas>
-        <div class="control"><label for="stretch">Stretch</label><input id="stretch" type="range" min="0" max="100" value="0"></div>
-        <p class="note">Idealized geometry: rigid struts rotating at the joints.</p></div>
+    <div class="page-head"><h1>Design</h1><p class="intro">Optical setups, process schematics and 3D visualizations. I work in CATIA, SolidWorks and Blender.</p></div>
+    <section class="group">
+      <header><h2>Optical setup</h2><p></p></header>
+      <figure class="shot wide"><a href="img-optics.jpg" class="zoom"><img src="img-optics.jpg" alt="Top view of a laser, a row of mounted optical elements and a detector on an optical table" loading="lazy"></a>
+        <figcaption><strong>Free-space optics for polarization-dependent angle analysis</strong><span>Laser, optical elements and detector aligned on the table.</span></figcaption></figure>
     </section>
-    <h2>Mechanical designs</h2><br>
-    <!-- EDIT PROJECTS: to add a picture, replace "Image coming soon" with <img src="my-picture.png" alt="what it shows"> -->
-    <div class="cards">
-      <article class="card"><div class="thumb">Image coming soon</div><h3>CAD design 1</h3><p>What it does and what you designed.</p></article>
-      <article class="card"><div class="thumb">Image coming soon</div><h3>CAD design 2</h3><p>What it does and what you designed.</p></article>
-    </div>
-    <h2>Interface designs</h2><br>
-    <!-- EDIT PROJECTS: to add a picture, replace "Image coming soon" with <img src="my-picture.png" alt="what it shows"> -->
-    <div class="cards">
-      <article class="card"><div class="thumb">Image coming soon</div><h3>UI design 1</h3><p>Who it is for and what problem it solves.</p></article>
-      <article class="card"><div class="thumb">Image coming soon</div><h3>UI design 2</h3><p>Who it is for and what problem it solves.</p></article>
-    </div>
+    <section class="group">
+      <header><h2>Process schematics</h2><p>How a material goes from ink or feedstock to a tested part.</p></header>
+      <div class="duo">
+      <figure class="shot"><a href="img-membrane-process.jpg" class="zoom"><img src="img-membrane-process.jpg" alt="Seven-step diagram from stirring inks to testing printed membranes" loading="lazy"></a>
+        <figcaption><strong>Membrane fabrication and testing</strong><span>Ink preparation, direct ink writing, water bath and stirred-cell filtration.</span></figcaption></figure>
+      <figure class="shot"><a href="img-fiber-spinning.jpg" class="zoom"><img src="img-fiber-spinning.jpg" alt="Fiber spinning line with syringe pumps, bath, winders and furnace" loading="lazy"></a>
+        <figcaption><strong>Coaxial fiber spinning for blade recycling</strong><span>From <a href="https://doi.org/10.1021/acssuschemeng.3c07484">Thippanna et al., ACS Sustainable Chemistry &amp; Engineering, 2024</a>.</span></figcaption></figure>
+      </div>
+    </section>
+    <section class="group">
+      <header><h2>3D visualization</h2><p>Renders that explain structures too small or too hidden to photograph.</p></header>
+      <div class="gallery">
+      <figure class="shot"><a href="img-mdiw-butterfly.jpg" class="zoom"><img src="img-mdiw-butterfly.jpg" alt="Render of a printhead laying down striped film, with a butterfly" loading="lazy"></a>
+        <figcaption><strong>Multiphase printing for PVDF-ZnO</strong><span>Made in Blender, with the layer-multiplying elements shown beside the printhead.</span></figcaption></figure>
+      <figure class="shot"><a href="img-mdiw-laser.jpg" class="zoom"><img src="img-mdiw-laser.jpg" alt="Render of a printhead and a green laser over a line of particles" loading="lazy"></a>
+        <figcaption><strong>Printing with in-line light</strong><span>A laser acts on the particle-filled line as it leaves the printhead.</span></figcaption></figure>
+      <figure class="shot"><a href="img-copper-surface.jpg" class="zoom"><img src="img-copper-surface.jpg" alt="Render of particle-covered surfaces with bacteria under water" loading="lazy"></a>
+        <figcaption><strong>Particle surface under sunlight</strong><span>Copper-colored particles, polymer chains and bacteria in water.</span></figcaption></figure>
+      <figure class="shot"><a href="img-stripes-particles.jpg" class="zoom"><img src="img-stripes-particles.jpg" alt="Two striped slabs with scattered and clustered particles" loading="lazy"></a>
+        <figcaption><strong>Particles in printed stripes</strong><span>Two states of particles held in channels under polymer chains.</span></figcaption></figure>
+      <figure class="shot"><a href="img-stripes-chains.jpg" class="zoom"><img src="img-stripes-chains.jpg" alt="Striped slab with tangled chains on the dark stripes" loading="lazy"></a>
+        <figcaption><strong>Chains confined in stripes</strong><span>Polymer chains in alternating layers.</span></figcaption></figure>
+      <figure class="shot"><a href="img-lattices.jpg" class="zoom"><img src="img-lattices.jpg" alt="Three stacks of round filaments" loading="lazy"></a>
+        <figcaption><strong>Printed filament lattices</strong><span>Alternating and uniform filament stacks.</span></figcaption></figure>
+      <figure class="shot"><a href="img-bacteria.jpg" class="zoom"><img src="img-bacteria.jpg" alt="Render of bacteria above a layered surface" loading="lazy"></a>
+        <figcaption><strong>Bacteria meeting a surface</strong><span>Bacteria approaching a layered coating with a droplet.</span></figcaption></figure>
+      <figure class="shot"><a href="img-core-shell.jpg" class="zoom"><img src="img-core-shell.jpg" alt="Translucent green particle with a darker core" loading="lazy"></a>
+        <figcaption><strong>Core-shell particle</strong><span>A rough translucent shell around a dense core.</span></figcaption></figure>
+      </div>
+    </section>
+
   </main>
 
   <!-- EDIT CONTACT: Use only links you want to make public. -->
@@ -73,6 +92,6 @@
   </footer>
 
   <script src="site.js"></script>
-<script src="auxetic.js"></script>
+<script src="zoom.js"></script>
 </body>
 </html>

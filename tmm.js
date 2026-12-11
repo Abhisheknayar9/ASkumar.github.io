@@ -1,3 +1,4 @@
+(function () {
 // Transfer-matrix method, normal incidence, lossless layers.
 const cv = document.getElementById('tmm-c'), g = cv.getContext('2d');
 const pairs = document.getElementById('pairs'), nh = document.getElementById('nh');
@@ -27,3 +28,4 @@ function draw() {
   g.stroke();
 }
 pairs.addEventListener('input', draw); nh.addEventListener('input', draw); draw();
+})();

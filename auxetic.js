@@ -1,3 +1,4 @@
+(function () {
 // Re-entrant honeycomb: inclined struts rotate as the cell is stretched sideways.
 const cv = document.getElementById('aux-c'), g = cv.getContext('2d');
 const slider = document.getElementById('stretch');
@@ -20,3 +21,4 @@ function draw() {
   g.fillText('Pull sideways ←  →', 20, 405);
 }
 slider.addEventListener('input', draw); draw();
+})();

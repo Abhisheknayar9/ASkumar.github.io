@@ -93,8 +93,8 @@
     green.intensity = laser * (1.1 + Math.sin(spin * 9) * .15) * (1 - .6 * zoom);
     camera.position.set(0, 5.2 - 2.4 * zoom, 7.8 - 3.4 * zoom);
     camera.lookAt(0, -.45 + .7 * zoom, 0);
-    text.textContent = morph > .6 ? (hand > 0 ? 'Right' : 'Left') + '-twisted chiral gold nanoparticle'
-      : morph > .02 ? 'Cubes twisting' : align > .9 ? 'Aligned by the laser' : laser > .1 ? 'Laser on, particles aligning' : 'Gold nanocubes in resin';
+    text.textContent = morph > .6 ? 'Future direction: ' + (hand > 0 ? 'right' : 'left') + '-twisted chiral gold'
+      : morph > .02 ? 'Future direction: CPL twisting' : align > .9 ? 'Aligned by the laser' : laser > .1 ? 'Laser on, particles aligning' : 'Gold nanocubes in resin';
     renderer.render(scene, camera);
   }
   function size() {

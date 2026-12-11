@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abhishek Saji Kumar | Materials Science &amp; Engineering</title>
   <meta name="description" content="Abhishek Saji Kumar studies optical materials, nanophotonics and 3D printing at Arizona State University. Explore research and publications.">
-  <meta name="theme-color" content="#f9fbfa">
+  <meta name="theme-color" content="#ffffff">
   <!-- Design lives in style.css. Search for EDIT BIO to change the introduction. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
 </head>
@@ -15,8 +17,8 @@
   <header class="wrap mast">
     <a href="#top" class="brand" aria-label="Abhishek Saji Kumar, home">
       <svg viewBox="0 0 38 38" aria-hidden="true">
-        <path fill="#006958" d="M1 13 19 3 37 13 19 23Z"/>
-        <path d="m3 19 16 9 16-9M3 25l16 9 16-9" stroke="#006958" stroke-width="2.7" fill="none"/>
+        <path fill="#0b6e5f" d="M1 13 19 3 37 13 19 23Z"/>
+        <path d="m3 19 16 9 16-9M3 25l16 9 16-9" stroke="#0b6e5f" stroke-width="2.7" fill="none"/>
         <circle cx="19" cy="13" r="3.3" fill="#ffce70"/>
       </svg>
       <span>ASK</span>
@@ -46,13 +48,14 @@
       </div>
       <!-- A conceptual 3D illustration, not microscopy or measured data. -->
       <figure class="illustration">
+        <p class="direction"><strong>Scattered particles: done.</strong> Chiral particles with circularly polarized light (CPL): future direction.</p>
         <div class="hero-stage"><canvas id="gold-c" role="img" aria-label="A green laser aligns gold nanocubes in resin, then each cube twists into a chiral nanoparticle"></canvas>
           <p class="stage-text" id="gold-text" aria-live="off"></p></div>
         <figcaption>
           <div class="choice" role="group" aria-label="Animation step">
             <button type="button" data-step="0" aria-pressed="false">Scattered</button>
             <button type="button" data-step="1" aria-pressed="false">Aligned</button>
-            <button type="button" data-step="2" aria-pressed="false">Chiral</button>
+            <button type="button" data-step="2" aria-pressed="false">Chiral (future)</button>
             <button type="button" data-step="play" aria-pressed="true">Play</button>
           </div>
           <span class="figtext">Schematic · cursor left or right changes the twist direction</span>
@@ -130,11 +133,14 @@
 
     <section class="block" id="membrane" aria-labelledby="mem-h">
       <div><h2 id="mem-h">Soil-inspired membranes</h2>
-        <p class="context">3D-printed PVDF membranes with layered, hierarchical pores for separating oil from water.</p>
+        <p class="claim">First in class: controlling submicrometer pore distributions through layer-specific ink formulations.</p>
+        <p class="context">Unlike a homogeneous membrane, this design introduces an additional engineering variable: the spatial distribution of material composition through the membrane thickness.</p>
         <a class="more" href="https://doi.org/10.1021/acsami.4c18528">Read the paper</a></div>
-      <div><canvas id="mem-c" width="760" height="360" role="img" aria-label="Water passing through a layered porous membrane while oil droplets stay above it"></canvas>
+      <div><canvas id="mem-c" width="900" height="580" role="img" aria-label="Large particles are caught in the large pores, smaller ones deeper in finer pores. A cleaning flush removes them and filtration starts again."></canvas>
+        <div class="control"><button type="button" id="mem-clean">Clean now</button><span id="mem-state" aria-live="polite">Filtering</span>
+          <span class="flux">Flux <i><b id="mem-flux"></b></i></span></div>
         <div class="control"><span><strong>99.02%</strong> oil rejection</span><span><strong>99.48%</strong> flux recovery</span></div>
-        <p class="note">Blue: water. Amber: oil. Pore sizes and droplets are illustrative; the numbers are from the paper.</p></div>
+        <p class="note">The numbers are from the paper. The animation is a schematic with pores and particles greatly enlarged.</p></div>
     </section>
 
 

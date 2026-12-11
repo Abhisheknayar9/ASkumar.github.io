@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Simulations | Abhishek Saji Kumar</title>
   <meta name="description" content="Simulation work by Abhishek Saji Kumar.">
-  <meta name="theme-color" content="#f9fbfa">
+  <meta name="theme-color" content="#ffffff">
   <!-- Design lives in style.css. Search for EDIT BIO to change the introduction. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
 </head>
@@ -15,8 +17,8 @@
   <header class="wrap mast">
     <a href="index.html" class="brand" aria-label="Abhishek Saji Kumar, home">
       <svg viewBox="0 0 38 38" aria-hidden="true">
-        <path fill="#006958" d="M1 13 19 3 37 13 19 23Z"/>
-        <path d="m3 19 16 9 16-9M3 25l16 9 16-9" stroke="#006958" stroke-width="2.7" fill="none"/>
+        <path fill="#0b6e5f" d="M1 13 19 3 37 13 19 23Z"/>
+        <path d="m3 19 16 9 16-9M3 25l16 9 16-9" stroke="#0b6e5f" stroke-width="2.7" fill="none"/>
         <circle cx="19" cy="13" r="3.3" fill="#ffce70"/>
       </svg>
       <span>ASK</span>
@@ -32,22 +34,39 @@
   </header>
 
   <main id="main" class="wrap">
-    <div class="page-head"><p class="eyebrow">Modeling</p><h1>Simulations</h1><p class="intro">Models I build to understand how structure controls light and materials.</p></div>
-    <section class="block" aria-labelledby="tmm-h">
-      <div><h2 id="tmm-h">Live: multilayer mirror</h2>
-        <p class="context">Reflectance of alternating high and low index layers, each a quarter wave thick at 600 nm. Calculated in your browser with the transfer-matrix method.</p></div>
-      <div><canvas id="tmm-c" width="760" height="380" role="img" aria-label="Reflectance against wavelength for the layer stack"></canvas>
-        <div class="control"><label for="pairs">Layer pairs</label><input id="pairs" type="range" min="1" max="10" value="4"><strong id="pairs-o"></strong></div>
-        <div class="control"><label for="nh">High index</label><input id="nh" type="range" min="1.6" max="2.8" step="0.05" value="2.3"><strong id="nh-o"></strong></div>
-        <p class="note">Normal incidence, no absorption or dispersion. Low index 1.46, glass substrate 1.52, in air.</p></div>
+    <div class="page-head"><h1>Simulations</h1><p class="intro">Models of how light, flow and structure behave in the materials I work on.</p></div>
+    <section class="group">
+      <header><h2>Nanoparticle optics</h2><p>How nanoparticles shape the light field around them, and how particle size changes absorption.</p></header>
+      <div class="duo">
+      <figure class="shot"><a href="sim-field.gif" class="zoom"><img src="sim-field.gif" alt="Animation of the field around three touching circular particles" loading="lazy"></a>
+        <figcaption><strong>Field around a three-particle cluster</strong><span>Animated field distribution. Brighter colors mark a stronger field.</span></figcaption></figure>
+      <figure class="shot"><a href="img-sim-spectra.jpg" class="zoom"><img src="img-sim-spectra.jpg" alt="Line graph of normalized absorption against wavelength for six particle sizes" loading="lazy"></a>
+        <figcaption><strong>Absorption against particle size</strong><span>Normalized absorption from 400 to 900 nm for particle sizes of 30 to 120 nm.</span></figcaption></figure>
+      </div>
     </section>
-    <h2>Projects</h2><br>
-    <!-- EDIT PROJECTS: to add a picture, replace "Image coming soon" with <img src="my-picture.png" alt="what it shows"> -->
-    <div class="cards">
-      <article class="card"><div class="thumb">Image coming soon</div><h3>Simulation project 1</h3><p>Question, method and main result.</p></article>
-      <article class="card"><div class="thumb">Image coming soon</div><h3>Simulation project 2</h3><p>Question, method and main result.</p></article>
-      <article class="card"><div class="thumb">Image coming soon</div><h3>Simulation project 3</h3><p>Question, method and main result.</p></article>
-    </div>
+    <section class="group">
+      <header><h2>Fluid dynamics</h2><p>Flow inside a multiphase direct ink writing printhead.</p></header>
+      <figure class="shot wide"><a href="img-sim-flow.jpg" class="zoom"><img src="img-sim-flow.jpg" alt="Flow simulation of two streams dividing into thin alternating layers" loading="lazy"></a>
+        <figcaption><strong>Layer multiplication</strong><span>Two streams split and restack stage by stage into many thin layers. The color scale shows shear strain.</span></figcaption></figure>
+    </section>
+    <section class="group">
+      <header><h2>Finite element analysis</h2><p>Mechanical response of a re-entrant (auxetic) lattice under tension.</p></header>
+      <div class="duo">
+      <figure class="shot"><a href="img-sim-fea.jpg" class="zoom"><img src="img-sim-fea.jpg" alt="Auxetic lattice before and after stretching" loading="lazy"></a>
+        <figcaption><strong>Undeformed and stretched</strong><span>Deformed shape of the lattice under a tensile load.</span></figcaption></figure>
+      <div class="shot"><canvas id="aux-c" width="760" height="420" role="img" aria-label="Interactive re-entrant honeycomb that expands sideways when stretched"></canvas>
+        <div class="control"><label for="stretch">Stretch</label><input id="stretch" type="range" min="0" max="100" value="0"></div>
+        <p class="note">Interactive illustration of the auxetic idea, using idealized rigid struts. Not an FEA result.</p></div>
+      </div>
+    </section>
+    <section class="group">
+      <header><h2>Thin-film optics</h2><p>A live transfer-matrix calculation of a multilayer mirror, running in your browser.</p></header>
+      <div class="shot wide"><canvas id="tmm-c" width="760" height="380" role="img" aria-label="Reflectance against wavelength for the layer stack"></canvas>
+        <div class="control"><label for="pairs">Layer pairs</label><input id="pairs" type="range" min="1" max="10" value="4"><strong id="pairs-o"></strong>
+          <label for="nh">High index</label><input id="nh" type="range" min="1.6" max="2.8" step="0.05" value="2.3"><strong id="nh-o"></strong></div>
+        <p class="note">Quarter-wave layers at 600 nm, normal incidence, no absorption. Low index 1.46 on glass (1.52), in air.</p></div>
+    </section>
+
   </main>
 
   <!-- EDIT CONTACT: Use only links you want to make public. -->
@@ -69,6 +88,8 @@
   </footer>
 
   <script src="site.js"></script>
+<script src="auxetic.js"></script>
 <script src="tmm.js"></script>
+<script src="zoom.js"></script>
 </body>
 </html>
